@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasks · Atlas CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <div class="sidebar-overlay"></div>
+ <aside class="sidebar">
+    <div class="sidebar-head">
+      <a href="dashboard.html" style="text-decoration:none;" class="brand-lockup">
+  <span class="brand-mark"><span class="bearing"></span></span>
+  <span class="brand-name">Atlas<span>CRM</span></span>
+</a>
+      <button class="sidebar-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav>
+      <p class="nav-label">Overview</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a></li>
+        <li><a class="nav-item" href="customer-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Customers</a></li>
+        <li><a class="nav-item" href="lead-management.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>Leads</a></li>
+        <li><a class="nav-item  active" href="task-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tasks</a></li>
+        <li><a class="nav-item" href="meetings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Meetings</a></li>
+        <li><a class="nav-item" href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>Calendar</a></li>
+      </ul>
+      <p class="nav-label">Organization</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="employee-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Employees</a></li>
+        <li><a class="nav-item" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</a></li>
+        <li><a class="nav-item" href="notifications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications<span class="nav-badge">5</span></a></li>
+      </ul>
+      <p class="nav-label">Account</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My Profile</a></li>
+        <li><a class="nav-item" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-foot"><span class="mini-avatar">RK</span><div class="sidebar-foot-text"><div class="name">Raya Khan</div><div class="role">Sales Manager</div></div></div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <button class="menu-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+      <div class="topbar-titles"><h1>Task Management</h1><p>37 tasks across your team</p></div>
+      <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" placeholder="Search tasks…"><kbd class="search-kbd">⌘K</kbd></div>
+      <div class="topbar-actions">
+        <div class="dropdown">
+          <button class="btn-icon" data-dropdown-trigger><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-dot"></span></button>
+          <div class="dropdown-panel"><div class="dropdown-panel-head"><h4>Notifications</h4><a href="notifications.html">View all</a></div></div>
+        </div>
+        <div class="dropdown"><button class="profile-trigger" data-dropdown-trigger><span class="mini-avatar">RK</span><span class="profile-name-block"><span class="name">Raya Khan</span><span class="role">Sales Manager</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dropdown-panel"><div class="menu-list">
+        <a href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My profile</a>
+        <a href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg>Settings</a>
+        <div class="menu-divider"></div>
+        <a class="danger" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Sign out</a>
+    </div>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <div class="page-header-row">
+        <div><div class="breadcrumb"><a href="dashboard.html">Home</a> / <span>Tasks</span></div></div>
+        <a href="create-task.html" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          Create Task
+        </a>
+      </div>
+
+      <!-- Summary cards -->
+      <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);">
+        <article class="stat-card" style="animation-delay:.02s">
+          <div class="stat-top"><span class="stat-icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span></div>
+          <div class="stat-value" id="count-todo">12</div>
+          <div class="stat-label">To Do</div>
+        </article>
+        <article class="stat-card" style="animation-delay:.08s">
+          <div class="stat-top"><span class="stat-icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span></div>
+          <div class="stat-value" id="count-inprogress">8</div>
+          <div class="stat-label">In Progress</div>
+        </article>
+        <article class="stat-card" style="animation-delay:.14s">
+          <div class="stat-top"><span class="stat-icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></span></div>
+          <div class="stat-value" id="count-done">17</div>
+          <div class="stat-label">Completed</div>
+        </article>
+        <article class="stat-card" style="animation-delay:.2s">
+          <div class="stat-top"><span class="stat-icon coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span></div>
+          <div class="stat-value">3</div>
+          <div class="stat-label">Overdue</div>
+        </article>
+      </div>
+
+      <!-- Kanban board -->
+      <div class="task-cols">
+
+        <div class="task-col todo">
+          <div class="task-col-header">TO DO <span class="count" id="todo-count">4</span></div>
+          <div class="task-col-body" id="col-todo">
+
+            <div class="task-card">
+              <div class="task-card-top">
+                <div class="task-card-title">Onboard Orbit Labs account</div>
+                <span class="priority-label high">High</span>
+              </div>
+              <div class="task-card-meta">Assigned to Raya Khan</div>
+              <div class="task-card-footer">
+                <div class="task-assignees">
+                  <div class="ta" style="background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">RK</div>
+                </div>
+                <span class="task-due">Due Jul 4</span>
+              </div>
+            </div>
+
+            <div class="task-card">
+              <div class="task-card-top">
+                <div class="task-card-title">Prepare Q3 revenue report</div>
+                <span class="priority-label medium">Medium</span>
+              </div>
+              <div class="task-card-meta">Assigned to Maya Patel</div>
+              <div class="task-card-footer">
+                <div class="task-assignees">
+                  <div class="ta" style="background:linear-gradient(135deg,var(--teal-500),var(--blue-500));">MP</div>
+                </div>
+                <span class="task-due">Due Jul 8</span>
+              </div>
+            </div>
+
+            <div class="task-card">
+              <div class="task-card-top">
+                <div class="task-card-title">Update CRM data for Harborline</div>
+                <span class="priority-label low">Low</span>
+              </div>
+              <div class="task-card-meta">Assigned to Zain Jawed</div>
+              <div class="task-card-footer">
+                <div class="task-assignees">
+                  <div class="ta" style="background:linear-gradient(135deg,var(--violet-500),var(--blue-600));">ZJ</div>
+                </div>
+                <span class="task-due">Due Jul 12</span>
+              </div>
+            </div>
+
+            <div class="task-card">
+              <div class="task-card-top">
+                <div class="task-card-title">Draft new email sequence for SMB leads</div>
+                <span class="priority-label medium">Medium</span>
+              </div>
+              <div class="task-card-meta">Assigned to Laiba Maaz</div>
+              <div class="task-card-footer">
+                <div class="task-assignees">
+                  <div class="ta" style="background:linear-gradient(135deg,var(--coral-500),var(--amber-500));">LM</div>
+                </div>
+                <span class="task-due">Due Jul 15</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="task-col inprogress">
+          <div class="task-col-header">IN PROGRESS <span class="count" id="inprogress-count">3</span></div>
+          <div class="task-col-body" id="col-inprogress">
+
+            <div class="task-card">
+              <div class="task-card-top">
+                <div class="task-card-title">Follow up with Vantage Co. renewal</div>
+                <span class="priority-label high">High</span>
+              </div>
+              <div class="task-card-meta">Assigned to Raya Khan</div>
+              <div class="progress-wrap" style="margin:8px 0;">
+                <div class="progress-label-row"><span>Progress</span><span>65%</span></div>
+                <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+              </div>
+              <div class="task-card-footer">
+                <div class="task-assignees">
+                  <div class="ta" style="background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">RK</div>
+                </div>
+                <span class="task-due">Due Jul 1</span>
+              </div>
+            </div>
+
+            <div class="task-card">
+              <div class="task-card-top">
+                <div class="task-card-title">Design new sales deck for enterprise pitch</div>
+                <span class="priority-label high">High</span>
+              </div>
+              <div class="task-card-meta">Assigned to Omar Basit</div>
+              <div class="progress-wrap" style="margin:8px 0;">
+                <div class="progress-label-row"><span>Progress</span><span>40%</span></div>
+                <div class="progress-bar"><div class="progress-fill warn" style="width:40%"></div></div>
+              </div>
+              <div class="task-card-footer">
+                <div class="task-assignees">
+                  <div class="ta" style="background:linear-gradient(135deg,var(--blue-600),var(--teal-500));">OB</div>
+                </div>
+                <span class="task-due overdue">Overdue</span>
+              </div>
+            </div>
+
+            <div class="task-card">
+              <div class="task-card-top">
+                <div class="task-card-title">Audit lead sources for Q2</div>
+                <span class="priority-label medium">Medium</span>
+              </div>
+              <div class="task-card-meta">Assigned to Maya Patel</div>
+              <div class="progress-wrap" style="margin:8px 0;">
+                <div class="progress-label-row"><span>Progress</span><span>80%</span></div>
+                <div class="progress-bar"><div class="progress-fill" style="width:80%"></div></div>
+              </div>
+              <div class="task-card-footer">
+                <div class="task-assignees">
+                  <div class="ta" style="background:linear-gradient(135deg,var(--teal-500),var(--blue-500));">MP</div>
+                </div>
+                <span class="task-due">Due Jul 2</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="task-col done">
+          <div class="task-col-header">DONE <span class="count" id="done-count">3</span></div>
+          <div class="task-col-body" id="col-done">
+
+            <div class="task-card" style="opacity:.7;">
+              <div class="task-card-top">
+                <div class="task-card-title" style="text-decoration:line-through;color:var(--ink-400);">Q2 pipeline review meeting</div>
+                <span class="priority-label low">Low</span>
+              </div>
+              <div class="task-card-meta">Completed by Raya Khan</div>
+              <div class="task-card-footer">
+                <div class="task-assignees"><div class="ta" style="background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">RK</div></div>
+                <span class="task-due" style="color:var(--teal-500);">✓ Done</span>
+              </div>
+            </div>
+
+            <div class="task-card" style="opacity:.7;">
+              <div class="task-card-top">
+                <div class="task-card-title" style="text-decoration:line-through;color:var(--ink-400);">Send Bramwell contract renewal</div>
+                <span class="priority-label high">High</span>
+              </div>
+              <div class="task-card-meta">Completed by Raya Khan</div>
+              <div class="task-card-footer">
+                <div class="task-assignees"><div class="ta" style="background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">RK</div></div>
+                <span class="task-due" style="color:var(--teal-500);">✓ Done</span>
+              </div>
+            </div>
+
+            <div class="task-card" style="opacity:.7;">
+              <div class="task-card-top">
+                <div class="task-card-title" style="text-decoration:line-through;color:var(--ink-400);">Set up Summitware demo call</div>
+                <span class="priority-label medium">Medium</span>
+              </div>
+              <div class="task-card-meta">Completed by Zain Jawed</div>
+              <div class="task-card-footer">
+                <div class="task-assignees"><div class="ta" style="background:linear-gradient(135deg,var(--violet-500),var(--blue-600));">ZJ</div></div>
+                <span class="task-due" style="color:var(--teal-500);">✓ Done</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </main>
+     <footer class="app-footer">
+  <span>© 2026 Atlas CRM · All rights reserved</span>
+ </footer>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+// Load tasks from localStorage (added from create-task.html)
+const TASKS_KEY = 'atlas_crm_tasks';
+function readTasks() { try { return JSON.parse(localStorage.getItem(TASKS_KEY) || '[]'); } catch(e) { return []; } }
+
+const priorityColors = { High: 'high', Medium: 'medium', Low: 'low' };
+const colMap = { 'To Do': 'col-todo', 'In Progress': 'col-inprogress', 'Done': 'col-done' };
+const countMap = { 'To Do': 'todo-count', 'In Progress': 'inprogress-count', 'Done': 'done-count' };
+
+function updateCounts() {
+  ['col-todo','col-inprogress','col-done'].forEach(id => {
+    const col = document.getElementById(id);
+    const counterIds = { 'col-todo': 'todo-count', 'col-inprogress': 'inprogress-count', 'col-done': 'done-count' };
+    document.getElementById(counterIds[id]).textContent = col.querySelectorAll('.task-card').length;
+  });
+}
+
+readTasks().forEach(t => {
+  const colId = colMap[t.status] || 'col-todo';
+  const col = document.getElementById(colId);
+  if (!col) return;
+  const inits = (t.assignee || '??').split(' ').map(p=>p[0]).join('').slice(0,2).toUpperCase();
+  const card = document.createElement('div');
+  card.className = 'task-card row-new-entry';
+  card.innerHTML = `
+    <div class="task-card-top">
+      <div class="task-card-title">${t.title}</div>
+      <span class="priority-label ${priorityColors[t.priority] || 'medium'}">${t.priority}</span>
+    </div>
+    <div class="task-card-meta">Assigned to ${t.assignee || '—'}</div>
+    <div class="task-card-footer">
+      <div class="task-assignees"><div class="ta" style="background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">${inits}</div></div>
+      <span class="task-due">${t.due ? 'Due ' + t.due : ''}</span>
+    </div>
+  `;
+  col.insertAdjacentElement('afterbegin', card);
+});
+
+updateCounts();
+
+if (new URLSearchParams(window.location.search).get('added') === '1') {
+  const tasks = readTasks();
+  if (tasks.length) {
+    const banner = document.createElement('div');
+    banner.className = 'alert alert-success';
+    banner.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><div><strong>Task created.</strong> "${tasks[0].title}" added to the board.</div>`;
+    document.querySelector('.page-content').insertAdjacentElement('afterbegin', banner);
+  }
+}
+</script>
+</body>
+</html>

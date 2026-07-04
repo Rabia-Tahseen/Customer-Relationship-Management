@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Profile · Atlas CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <div class="sidebar-overlay"></div>
+   <aside class="sidebar">
+    <div class="sidebar-head">
+      <a href="dashboard.html" style="text-decoration:none;" class="brand-lockup">
+  <span class="brand-mark"><span class="bearing"></span></span>
+  <span class="brand-name">Atlas<span>CRM</span></span>
+</a>
+      <button class="sidebar-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav>
+      <p class="nav-label">Overview</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a></li>
+        <li><a class="nav-item" href="customer-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Customers</a></li>
+        <li><a class="nav-item" href="lead-management.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>Leads</a></li>
+        <li><a class="nav-item" href="task-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tasks</a></li>
+        <li><a class="nav-item" href="meetings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Meetings</a></li>
+        <li><a class="nav-item" href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>Calendar</a></li>
+      </ul>
+      <p class="nav-label">Organization</p>
+      <ul class="nav-list">
+        <li><a class="nav-item  active" href="employee-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Employees</a></li>
+        <li><a class="nav-item" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</a></li>
+        <li><a class="nav-item" href="notifications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications<span class="nav-badge">5</span></a></li>
+      </ul>
+      <p class="nav-label">Account</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My Profile</a></li>
+        <li><a class="nav-item" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-foot"><span class="mini-avatar">RK</span><div class="sidebar-foot-text"><div class="name">Raya Khan</div><div class="role">Sales Manager</div></div></div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <button class="menu-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+      <div class="topbar-titles"><h1>Employee Profile</h1><p id="topbar-sub">Loading…</p></div>
+      <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" placeholder="Search…"><kbd class="search-kbd">⌘K</kbd></div>
+      <div class="topbar-actions">
+        <div class="dropdown">
+          <button class="btn-icon" data-dropdown-trigger><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-dot"></span></button>
+          <div class="dropdown-panel"><div class="dropdown-panel-head"><h4>Notifications</h4><a href="notifications.html">View all</a></div></div>
+        </div>
+         <div class="dropdown"><button class="profile-trigger" data-dropdown-trigger><span class="mini-avatar">RK</span><span class="profile-name-block"><span class="name">Raya Khan</span><span class="role">Sales Manager</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dropdown-panel"><div class="menu-list">
+        <a href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My profile</a>
+        <a href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg>Settings</a>
+        <div class="menu-divider"></div>
+        <a class="danger" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Sign out</a>
+    </div>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <div class="breadcrumb"><a href="dashboard.html">Home</a> / <a href="employee-list.html">Employees</a> / <span id="bc-name">Profile</span></div>
+
+      <div class="emp-profile-head">
+        <div class="emp-avatar" id="prof-avatar" style="width:88px;height:88px;font-size:1.7rem;position:relative;z-index:1;border:3px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-weight:700;"></div>
+        <div class="emp-profile-head-meta">
+          <h2 id="prof-name">—</h2>
+          <p id="prof-title">—</p>
+          <div class="emp-profile-head-tags">
+            <span class="badge badge-active">Active</span>
+            <span class="badge" id="prof-tenure">—</span>
+            <span class="badge" id="prof-tag">—</span>
+          </div>
+        </div>
+        <div class="emp-profile-head-actions">
+          <button class="btn btn-primary" id="assign-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Assign Task
+          </button>
+        </div>
+      </div>
+
+      <div class="profile-grid">
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <div class="profile-card">
+            <h4>Contact Information</h4>
+            <div class="info-row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg></span>
+              <div><div class="lbl">Email</div><div class="val" id="prof-email">—</div></div>
+            </div>
+            <div class="info-row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div><div class="lbl">Phone</div><div class="val">+1 (555) 200-1100</div></div>
+            </div>
+            <div class="info-row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+              <div><div class="lbl">Department</div><div class="val" id="prof-dept">—</div></div>
+            </div>
+            <div class="info-row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><div class="lbl">Location</div><div class="val" id="prof-location">—</div></div>
+            </div>
+            <div class="info-row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+              <div><div class="lbl">Joined</div><div class="val" id="prof-joined">—</div></div>
+            </div>
+          </div>
+
+          <div class="profile-card">
+            <h4>Performance</h4>
+            <div class="stat-mini-row">
+              <div class="stat-mini"><div class="num" id="perf-tasks">—</div><div class="lbl">Open tasks</div></div>
+              <div class="stat-mini"><div class="num" id="perf-leads">—</div><div class="lbl">Active leads</div></div>
+              <div class="stat-mini"><div class="num" id="perf-score">—</div><div class="lbl">Completion</div></div>
+              <div class="stat-mini"><div class="num" id="perf-rev">—</div><div class="lbl">Revenue</div></div>
+            </div>
+          </div>
+
+          <div class="profile-card">
+            <h4>Skills</h4>
+            <div class="skill-list" id="prof-skills"></div>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-tabs">
+            <span class="profile-tab">Activity</span>
+          </div>
+          <div class="timeline" id="prof-timeline"></div>
+        </div>
+      </div>
+    </main>
+     <footer class="app-footer">
+  <span>© 2026 Atlas CRM · All rights reserved</span>
+ </footer>
+  </div>
+</div>
+
+<!-- Assign Task Modal -->
+<div class="modal-overlay" id="assign-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>Assign Task to <span id="modal-emp-name"></span></h3>
+      <button class="modal-close" onclick="document.getElementById('assign-modal').classList.remove('open')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <div class="field"><label>Task title</label><input class="input" id="modal-task-title" type="text" placeholder="e.g. Prepare Q3 report"></div>
+      <div class="form-grid">
+        <div class="field"><label>Priority</label><div class="select-wrap"><select id="modal-priority"><option>High</option><option selected>Medium</option><option>Low</option></select></div></div>
+        <div class="field"><label>Due date</label><input class="input" id="modal-due" type="date"></div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-ghost" onclick="document.getElementById('assign-modal').classList.remove('open')">Cancel</button>
+      <button class="btn btn-primary" id="modal-confirm">Assign Task</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+const EMPLOYEES = {
+  raya: {
+    name:'Raya Khan', initials:'RK', role:'Sales Manager', dept:'Sales',
+    gradient:'linear-gradient(135deg,var(--blue-500),var(--violet-500))',
+    email:'raya@atlascrm.io', location:'Karachi, PK', joined:'March 2020',
+    tenure:'5 yrs tenure', tag:'Top Performer',
+    tasks:24, leads:8, score:'96%', revenue:'$142k',
+    skills:[{label:'Pipeline Management',pct:95},{label:'Client Relations',pct:92},{label:'CRM Tools',pct:88},{label:'Negotiation',pct:91},{label:'Data Analysis',pct:74}],
+    timeline:[
+      {icon:'check',color:'teal',t:'Completed: Q2 pipeline review',d:'All 8 sub-tasks closed','time':'2 hours ago'},
+      {icon:'mail',color:'blue',t:'Sent renewal email to Bramwell Inc.',d:'Contract attached','time':'Yesterday'},
+      {icon:'cal',color:'amber',t:'Task assigned: Onboard Orbit Labs',d:'Priority: High · Due in 4 days','time':'2 days ago'},
+      {icon:'user',color:'violet',t:'Lead assigned: Dana Whitfield',d:'Vantage Co. · Est. $22k','time':'3 days ago'},
+    ]
+  },
+  maya: {
+    name:'Maya Patel', initials:'MP', role:'Account Executive', dept:'Sales',
+    gradient:'linear-gradient(135deg,var(--teal-500),var(--blue-500))',
+    email:'maya@atlascrm.io', location:'Mumbai, IN', joined:'July 2021',
+    tenure:'3 yrs tenure', tag:'Rising Star',
+    tasks:18, leads:14, score:'91%', revenue:'$98k',
+    skills:[{label:'Lead Qualification',pct:94},{label:'Client Relations',pct:89},{label:'Cold Outreach',pct:85},{label:'CRM Tools',pct:80},{label:'Presentation',pct:88}],
+    timeline:[
+      {icon:'check',color:'teal',t:'Closed deal: Northwind Co. — $18,400',d:'Won after 3-week negotiation','time':'8 min ago'},
+      {icon:'cal',color:'amber',t:'Task: Audit lead sources for Q2',d:'80% complete','time':'Yesterday'},
+      {icon:'mail',color:'blue',t:'Followed up with Brightpath Co.',d:'Sent pricing proposal','time':'2 days ago'},
+      {icon:'user',color:'violet',t:'Lead assigned: Priya Gandhi',d:'Orbit Labs · Est. $41k','time':'4 days ago'},
+    ]
+  },
+  zain: {
+    name:'Zain Jawed', initials:'ZJ', role:'Customer Success Lead', dept:'Customer Success',
+    gradient:'linear-gradient(135deg,var(--violet-500),var(--blue-600))',
+    email:'zain@atlascrm.io', location:'Lahore, PK', joined:'January 2022',
+    tenure:'2.5 yrs tenure', tag:'Team Lead',
+    tasks:31, leads:5, score:'88%', revenue:'$61k',
+    skills:[{label:'Customer Retention',pct:96},{label:'Onboarding',pct:91},{label:'Support Escalation',pct:87},{label:'CRM Tools',pct:83},{label:'Reporting',pct:79}],
+    timeline:[
+      {icon:'check',color:'teal',t:'Completed: Summitware demo setup',d:'Call scheduled for Jul 5','time':'1 hour ago'},
+      {icon:'user',color:'violet',t:'Onboarded: Tariq Anwar (Vantage)',d:'First session completed','time':'Yesterday'},
+      {icon:'cal',color:'amber',t:'Task: Update Harborline CRM data',d:'Priority: Low','time':'3 days ago'},
+      {icon:'mail',color:'blue',t:'Sent renewal reminder to Delgado & Sons',d:'Q3 renewal window open','time':'Last week'},
+    ]
+  },
+  aisha: {
+    name:'Aisha Chaudhry', initials:'AC', role:'Senior Engineer', dept:'Engineering',
+    gradient:'linear-gradient(135deg,var(--amber-500),var(--coral-500))',
+    email:'aisha@atlascrm.io', location:'Islamabad, PK', joined:'June 2019',
+    tenure:'5+ yrs tenure', tag:'Principal',
+    tasks:42, leads:2, score:'99%', revenue:'$0k',
+    skills:[{label:'Backend Systems',pct:98},{label:'API Design',pct:95},{label:'Database Opt.',pct:92},{label:'DevOps',pct:84},{label:'Code Review',pct:97}],
+    timeline:[
+      {icon:'check',color:'teal',t:'Deployed CRM v2.4 to production',d:'Zero downtime deployment','time':'3 hours ago'},
+      {icon:'cal',color:'amber',t:'Sprint review: Q2 features',d:'All 12 tickets closed','time':'Yesterday'},
+      {icon:'check',color:'teal',t:'Fixed critical bug in lead API',d:'Response time improved by 40%','time':'2 days ago'},
+      {icon:'mail',color:'blue',t:'Documented new webhook endpoints',d:'Published to internal wiki','time':'Last week'},
+    ]
+  },
+  omar: {
+    name:'Omar Basit', initials:'OB', role:'UI/UX Designer', dept:'Design',
+    gradient:'linear-gradient(135deg,var(--blue-600),var(--teal-500))',
+    email:'omar@atlascrm.io', location:'Dubai, UAE', joined:'September 2022',
+    tenure:'1.5 yrs tenure', tag:'On Leave',
+    tasks:11, leads:0, score:'84%', revenue:'$0k',
+    skills:[{label:'UI Design',pct:95},{label:'Prototyping',pct:90},{label:'User Research',pct:82},{label:'Figma',pct:97},{label:'Design Systems',pct:88}],
+    timeline:[
+      {icon:'check',color:'teal',t:'Delivered enterprise pitch deck designs',d:'5 slides, 2 variants','time':'2 weeks ago'},
+      {icon:'cal',color:'amber',t:'Currently on approved leave',d:'Returns July 15','time':'Now'},
+      {icon:'mail',color:'blue',t:'Handed off dashboard designs to engineering',d:'Figma files shared','time':'3 weeks ago'},
+      {icon:'user',color:'violet',t:'Completed brand refresh project',d:'New logo + color system','time':'Last month'},
+    ]
+  },
+  laiba: {
+    name:'Laiba Maaz', initials:'LM', role:'Growth Marketer', dept:'Marketing',
+    gradient:'linear-gradient(135deg,var(--coral-500),var(--amber-500))',
+    email:'laiba@atlascrm.io', location:'Karachi, PK', joined:'April 2023',
+    tenure:'1 yr tenure', tag:'Growth',
+    tasks:19, leads:6, score:'93%', revenue:'$34k',
+    skills:[{label:'Email Marketing',pct:92},{label:'Lead Generation',pct:88},{label:'Content Strategy',pct:85},{label:'Analytics',pct:79},{label:'SEO',pct:76}],
+    timeline:[
+      {icon:'check',color:'teal',t:'Launched Q3 email campaign',d:'Open rate: 38% (+12% vs avg)','time':'Today'},
+      {icon:'cal',color:'amber',t:'Task: Draft SMB email sequence',d:'In progress · Due Jul 15','time':'Yesterday'},
+      {icon:'user',color:'violet',t:'Lead gen report published',d:'12 new inbound leads from LinkedIn','time':'3 days ago'},
+      {icon:'mail',color:'blue',t:'Completed brand awareness audit',d:'Presented to leadership','time':'Last week'},
+    ]
+  }
+};
+
+function iconSvg(type) {
+  if (type==='check') return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>';
+  if (type==='mail') return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg>';
+  if (type==='cal') return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>';
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>';
+}
+const colorMap = {teal:['var(--teal-100)','#0E7C72'],blue:['var(--blue-100)','var(--blue-600)'],amber:['var(--amber-100)','#A06A0E'],violet:['var(--violet-100)','#5947D6']};
+
+const id = new URLSearchParams(window.location.search).get('id') || 'raya';
+const emp = EMPLOYEES[id] || EMPLOYEES.raya;
+
+document.title = emp.name + ' · Atlas CRM';
+document.getElementById('topbar-sub').textContent = emp.role + ' · ' + emp.dept;
+document.getElementById('bc-name').textContent = emp.name;
+document.getElementById('prof-avatar').textContent = emp.initials;
+document.getElementById('prof-avatar').style.background = emp.gradient;
+document.getElementById('prof-name').textContent = emp.name;
+document.getElementById('prof-title').textContent = emp.role + ' · ' + emp.dept + ' Department';
+document.getElementById('prof-tenure').textContent = emp.tenure;
+document.getElementById('prof-tag').textContent = emp.tag;
+document.getElementById('prof-email').textContent = emp.email;
+document.getElementById('prof-dept').textContent = emp.dept;
+document.getElementById('prof-location').textContent = emp.location;
+document.getElementById('prof-joined').textContent = emp.joined;
+document.getElementById('perf-tasks').textContent = emp.tasks;
+document.getElementById('perf-leads').textContent = emp.leads;
+document.getElementById('perf-score').textContent = emp.score;
+document.getElementById('perf-rev').textContent = emp.revenue;
+
+// Skills
+const skillsEl = document.getElementById('prof-skills');
+emp.skills.forEach(s => {
+  const cls = s.pct < 80 ? 'warn' : '';
+  skillsEl.innerHTML += `<div class="progress-wrap"><div class="progress-label-row"><span>${s.label}</span><span>${s.pct}%</span></div><div class="progress-bar"><div class="progress-fill ${cls}" style="width:${s.pct}%"></div></div></div>`;
+});
+
+// Timeline
+const timelineEl = document.getElementById('prof-timeline');
+emp.timeline.forEach(item => {
+  const [bg, clr] = colorMap[item.color] || colorMap.blue;
+  timelineEl.innerHTML += `<div class="timeline-item"><span class="timeline-dot" style="background:${bg};color:${clr};">${iconSvg(item.icon)}</span><div class="timeline-body"><div class="t">${item.t}</div><div class="d">${item.d}</div><span class="time">${item.time}</span></div></div>`;
+});
+
+document.getElementById('modal-emp-name').textContent = emp.name;
+document.getElementById('assign-btn').addEventListener('click', () => document.getElementById('assign-modal').classList.add('open'));
+document.getElementById('modal-confirm').addEventListener('click', function() {
+  const title = document.getElementById('modal-task-title').value.trim();
+  if (!title) { document.getElementById('modal-task-title').focus(); return; }
+  const TASKS_KEY = 'atlas_crm_tasks';
+  try {
+    const tasks = JSON.parse(localStorage.getItem(TASKS_KEY) || '[]');
+    tasks.unshift({ id:'t_'+Date.now(), title, assignee:emp.name, priority:document.getElementById('modal-priority').value, status:'To Do', due:document.getElementById('modal-due').value, createdAt:Date.now() });
+    localStorage.setItem(TASKS_KEY, JSON.stringify(tasks));
+  } catch(e) {}
+  document.getElementById('assign-modal').classList.remove('open');
+  document.getElementById('modal-task-title').value = '';
+  const banner = document.createElement('div');
+  banner.className = 'alert alert-success';
+  banner.style.marginBottom = '0';
+  banner.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><div><strong>Task assigned to ${emp.name}.</strong> It will appear in the Task List.</div>`;
+  document.querySelector('.page-content').insertAdjacentElement('afterbegin', banner);
+  setTimeout(() => banner.remove(), 3500);
+});
+</script>
+</body>
+</html>

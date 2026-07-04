@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meetings · Atlas CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+<div class="sidebar-overlay"></div>
+ <aside class="sidebar">
+    <div class="sidebar-head">
+      <a href="dashboard.html" style="text-decoration:none;" class="brand-lockup">
+  <span class="brand-mark"><span class="bearing"></span></span>
+  <span class="brand-name">Atlas<span>CRM</span></span>
+</a>
+      <button class="sidebar-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav>
+      <p class="nav-label">Overview</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a></li>
+        <li><a class="nav-item" href="customer-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Customers</a></li>
+        <li><a class="nav-item" href="lead-management.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>Leads</a></li>
+        <li><a class="nav-item" href="task-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tasks</a></li>
+        <li><a class="nav-item  active" href="meetings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Meetings</a></li>
+        <li><a class="nav-item" href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>Calendar</a></li>
+      </ul>
+      <p class="nav-label">Organization</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="employee-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Employees</a></li>
+        <li><a class="nav-item" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</a></li>
+        <li><a class="nav-item" href="notifications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications<span class="nav-badge">5</span></a></li>
+      </ul>
+      <p class="nav-label">Account</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My Profile</a></li>
+        <li><a class="nav-item" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a></li>
+      </ul>
+    </nav>
+  <div class="sidebar-foot"><span class="mini-avatar">RK</span><div class="sidebar-foot-text"><div class="name">Raya Khan</div><div class="role">Sales Manager</div></div></div>
+</aside>
+
+<div class="main-col">
+<header class="topbar">
+  <button class="menu-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+  <div class="topbar-titles"><h1>Meeting Scheduler</h1><p>Manage and schedule all your meetings</p></div>
+  <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" placeholder="Search meetings…"><kbd class="search-kbd">⌘K</kbd></div>
+  <div class="topbar-actions">
+    <div class="dropdown"><button class="btn-icon" data-dropdown-trigger><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-dot"></span></button>
+      <div class="dropdown-panel"><div class="dropdown-panel-head"><h4>Notifications</h4><a href="notifications.html">View all</a></div>
+        <div class="notif-item"><span class="notif-icon" style="background:var(--amber-100);color:#A06A0E;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><p class="notif-text">Meeting reminder: <b>Bramwell Renewal</b> in 30 min.</p><span class="notif-time">30 min</span></div></div>
+      </div>
+    </div>
+    <div class="dropdown"><button class="profile-trigger" data-dropdown-trigger><span class="mini-avatar">RK</span><span class="profile-name-block"><span class="name">Raya Khan</span><span class="role">Sales Manager</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dropdown-panel"><div class="menu-list">
+        <a href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My profile</a>
+        <a href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg>Settings</a>
+        <div class="menu-divider"></div>
+        <a class="danger" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Sign out</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-content">
+  <div class="page-header-row">
+    <div><div class="breadcrumb"><a href="dashboard.html">Home</a> / <span>Meetings</span></div></div>
+    <button class="btn btn-primary" onclick="document.getElementById('new-mtg-modal').classList.add('open')">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Schedule Meeting
+    </button>
+  </div>
+
+  <div class="toolbar">
+    <div class="toolbar-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" id="mtg-search" placeholder="Search meetings…"></div>
+    <div class="filter-select"><select id="mtg-filter-type"><option value="">Type: All</option><option value="client">Client</option><option value="internal">Internal</option><option value="demo">Demo</option></select></div>
+    <div class="filter-select"><select id="mtg-filter-status"><option value="">Status: All</option><option value="upcoming">Upcoming</option><option value="completed">Completed</option></select></div>
+    <div class="toolbar-spacer"></div>
+  </div>
+
+  <div class="meetings-list" id="meetings-list">
+    <div class="meeting-card" data-type="client" data-status="upcoming">
+      <div class="meeting-time-block"><div class="hm">10:00</div><div class="ap">AM</div><div class="dur">45 min</div></div>
+      <div class="meeting-body">
+        <div class="meeting-title">Renewal Discussion — Bramwell Inc.</div>
+        <div class="meeting-desc">Q3 enterprise contract review with Elena Cho. Agenda: renewal terms, feature expansion, pricing.</div>
+        <div class="meeting-meta-row">
+          <span class="meeting-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Jul 3, 2026</span>
+          <span class="meeting-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Elena Cho, Raya Khan</span>
+          <span class="meeting-meta-item">Google Meet</span>
+          <span class="badge badge-new" style="margin-left:auto;">Upcoming</span>
+        </div>
+        <div class="meeting-actions">
+          <a href="calendar.html" class="btn btn-primary" style="padding:8px 14px;font-size:.82rem;">View on Calendar</a>
+          <button class="btn btn-ghost" style="padding:8px 14px;font-size:.82rem;" onclick="this.textContent='Joined! ✓';this.disabled=true;this.style.color='var(--teal-500)';">Join Call</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="meeting-card" data-type="demo" data-status="upcoming">
+      <div class="meeting-time-block" style="background:var(--violet-100);"><div class="hm" style="color:var(--violet-500);">02:00</div><div class="ap" style="color:var(--violet-500);">PM</div><div class="dur">60 min</div></div>
+      <div class="meeting-body">
+        <div class="meeting-title">Product Demo — Orbit Labs</div>
+        <div class="meeting-desc">Live demo of the CRM API tier for Rhea Kapoor and her engineering team. Include sandbox walkthrough.</div>
+        <div class="meeting-meta-row">
+          <span class="meeting-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Jul 5, 2026</span>
+          <span class="meeting-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Rhea Kapoor, Zain Jawed</span>
+          <span class="meeting-meta-item">Zoom</span>
+          <span class="badge badge-qualified" style="margin-left:auto;">Demo</span>
+        </div>
+        <div class="meeting-actions">
+          <a href="calendar.html" class="btn btn-primary" style="padding:8px 14px;font-size:.82rem;">View on Calendar</a>
+          <button class="btn btn-ghost" style="padding:8px 14px;font-size:.82rem;" onclick="this.textContent='Joined! ✓';this.disabled=true;this.style.color='var(--teal-500)';">Join Call</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="meeting-card" data-type="internal" data-status="upcoming">
+      <div class="meeting-time-block" style="background:var(--teal-100);"><div class="hm" style="color:#0E7C72;">09:30</div><div class="ap" style="color:#0E7C72;">AM</div><div class="dur">30 min</div></div>
+      <div class="meeting-body">
+        <div class="meeting-title">Weekly Sales Standup</div>
+        <div class="meeting-desc">Team sync on pipeline updates, lead assignments, and blockers. Everyone expected to attend.</div>
+        <div class="meeting-meta-row">
+          <span class="meeting-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Jul 7, 2026 (Recurring)</span>
+          <span class="meeting-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Full Sales Team</span>
+          <span class="meeting-meta-item">Teams</span>
+          <span class="badge badge-active" style="margin-left:auto;">Internal</span>
+        </div>
+        <div class="meeting-actions">
+          <a href="calendar.html" class="btn btn-primary" style="padding:8px 14px;font-size:.82rem;">View on Calendar</a>
+          <button class="btn btn-ghost" style="padding:8px 14px;font-size:.82rem;" onclick="this.textContent='Joined! ✓';this.disabled=true;this.style.color='var(--teal-500)';">Join Call</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="meeting-card" data-type="client" data-status="completed" style="opacity:.7;">
+      <div class="meeting-time-block" style="background:var(--canvas);"><div class="hm" style="color:var(--ink-400);">11:00</div><div class="ap" style="color:var(--ink-400);">AM</div><div class="dur">45 min</div></div>
+      <div class="meeting-body">
+        <div class="meeting-title" style="color:var(--ink-600);">Onboarding Call — Vantage Co.</div>
+        <div class="meeting-desc">Initial onboarding session with Tariq Anwar. Covered CRM basics and account setup.</div>
+        <div class="meeting-meta-row">
+          <span class="meeting-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Jun 28, 2026</span>
+          <span class="meeting-meta-item">Tariq Anwar, Maya Patel</span>
+          <span class="badge badge-won" style="margin-left:auto;">Completed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+ <footer class="app-footer">
+  <span>© 2026 Atlas CRM · All rights reserved</span>
+ </footer>
+</div>
+</div>
+
+<!-- Schedule Meeting Modal -->
+<div class="modal-overlay" id="new-mtg-modal">
+  <div class="modal">
+    <div class="modal-header"><h3>Schedule Meeting</h3><button class="modal-close" onclick="document.getElementById('new-mtg-modal').classList.remove('open')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+    <div class="modal-body">
+      <div class="field"><label>Meeting title <span style="color:var(--danger-500)">*</span></label><input class="input" id="nm-title" type="text" placeholder="e.g. Q3 Renewal Discussion"></div>
+      <div class="form-grid">
+        <div class="field"><label>Date</label><input class="input" id="nm-date" type="date"></div>
+        <div class="field"><label>Time</label><input class="input" id="nm-time" type="time"></div>
+        <div class="field"><label>Duration</label><div class="select-wrap"><select id="nm-dur"><option>30 minutes</option><option selected>45 minutes</option><option>60 minutes</option><option>90 minutes</option></select></div></div>
+        <div class="field"><label>Type</label><div class="select-wrap"><select id="nm-type"><option value="client">Client</option><option value="internal">Internal</option><option value="demo">Demo</option></select></div></div>
+        <div class="field full"><label>Platform</label><div class="select-wrap"><select><option>Google Meet</option><option>Zoom</option><option>Teams</option><option>In-person</option></select></div></div>
+      </div>
+      <div class="field"><label>Attendees</label><input class="input" id="nm-att" type="text" placeholder="e.g. Elena Cho, Raya Khan"></div>
+      <div class="field"><label>Description</label><textarea class="textarea" id="nm-desc" rows="3" placeholder="Agenda or notes…"></textarea></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-ghost" onclick="document.getElementById('new-mtg-modal').classList.remove('open')">Cancel</button>
+      <button class="btn btn-primary" id="save-mtg-btn">Schedule</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+function filterMeetings(){
+  const q=document.getElementById('mtg-search').value.trim().toLowerCase();
+  const tp=document.getElementById('mtg-filter-type').value;
+  const st=document.getElementById('mtg-filter-status').value;
+  document.querySelectorAll('.meeting-card').forEach(c=>{
+    const show=(!q||c.textContent.toLowerCase().includes(q))&&(!tp||c.dataset.type===tp)&&(!st||c.dataset.status===st);
+    c.style.display=show?'':'none';
+  });
+}
+document.getElementById('mtg-search').addEventListener('input',filterMeetings);
+document.getElementById('mtg-filter-type').addEventListener('change',filterMeetings);
+document.getElementById('mtg-filter-status').addEventListener('change',filterMeetings);
+
+document.getElementById('save-mtg-btn').addEventListener('click',function(){
+  const title=document.getElementById('nm-title').value.trim();
+  if(!title){document.getElementById('nm-title').focus();return;}
+  const date=document.getElementById('nm-date').value||'TBD';
+  const time=document.getElementById('nm-time').value||'09:00';
+  const att=document.getElementById('nm-att').value||'—';
+  const type=document.getElementById('nm-type').value;
+  const [h,m]=time.split(':');const hr=parseInt(h);const ap=hr>=12?'PM':'AM';const hm=(hr%12||12)+':'+(m||'00');
+  const colors={client:['var(--blue-100)','var(--blue-700)'],internal:['var(--teal-100)','#0E7C72'],demo:['var(--violet-100)','var(--violet-500)']};
+  const [bg,clr]=colors[type]||colors.client;
+  const card=document.createElement('div');
+  card.className='meeting-card row-new-entry';card.dataset.type=type;card.dataset.status='upcoming';
+  card.innerHTML=`<div class="meeting-time-block" style="background:${bg};"><div class="hm" style="color:${clr};">${hm}</div><div class="ap" style="color:${clr};">${ap}</div><div class="dur">${document.getElementById('nm-dur').value}</div></div>
+    <div class="meeting-body"><div class="meeting-title">${title}</div><div class="meeting-desc">${document.getElementById('nm-desc').value||''}</div>
+    <div class="meeting-meta-row"><span class="meeting-meta-item">${date}</span><span class="meeting-meta-item">${att}</span><span class="badge badge-new" style="margin-left:auto;">Upcoming</span></div>
+    <div class="meeting-actions"><a href="calendar.html" class="btn btn-primary" style="padding:8px 14px;font-size:.82rem;">View on Calendar</a><button class="btn btn-ghost" style="padding:8px 14px;font-size:.82rem;" onclick="this.textContent='Joined! ✓';this.disabled=true;this.style.color='var(--teal-500)';">Join Call</button></div></div>`;
+  document.getElementById('meetings-list').insertAdjacentElement('afterbegin',card);
+  document.getElementById('new-mtg-modal').classList.remove('open');
+  document.getElementById('nm-title').value='';document.getElementById('nm-desc').value='';
+  const b=document.createElement('div');b.className='alert alert-success';b.style.marginBottom='0';
+  b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><div><strong>Meeting scheduled.</strong></div>';
+  document.querySelector('.page-content').insertAdjacentElement('afterbegin',b);setTimeout(()=>b.remove(),3000);
+});
+</script>
+</body>
+</html>

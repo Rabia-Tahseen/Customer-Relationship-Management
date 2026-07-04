@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Task · Atlas CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <div class="sidebar-overlay"></div>
+  <aside class="sidebar">
+    <div class="sidebar-head">
+      <a href="dashboard.html" style="text-decoration:none;" class="brand-lockup">
+  <span class="brand-mark"><span class="bearing"></span></span>
+  <span class="brand-name">Atlas<span>CRM</span></span>
+</a>
+      <button class="sidebar-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav>
+      <p class="nav-label">Overview</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a></li>
+        <li><a class="nav-item" href="customer-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Customers</a></li>
+        <li><a class="nav-item" href="lead-management.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>Leads</a></li>
+        <li><a class="nav-item  active" href="task-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tasks</a></li>
+        <li><a class="nav-item" href="meetings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Meetings</a></li>
+        <li><a class="nav-item" href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>Calendar</a></li>
+      </ul>
+      <p class="nav-label">Organization</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="employee-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Employees</a></li>
+        <li><a class="nav-item" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</a></li>
+        <li><a class="nav-item" href="notifications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications<span class="nav-badge">5</span></a></li>
+      </ul>
+      <p class="nav-label">Account</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My Profile</a></li>
+        <li><a class="nav-item" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-foot"><span class="mini-avatar">RK</span><div class="sidebar-foot-text"><div class="name">Raya Khan</div><div class="role">Sales Manager</div></div></div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <button class="menu-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+      <div class="topbar-titles"><h1>Create Task</h1><p>Add a new task to your team's board</p></div>
+      <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" placeholder="Search…"><kbd class="search-kbd">⌘K</kbd></div>
+      <div class="topbar-actions">
+        <div class="dropdown">
+          <button class="btn-icon" data-dropdown-trigger><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-dot"></span></button>
+          <div class="dropdown-panel"><div class="dropdown-panel-head"><h4>Notifications</h4><a href="notifications.html">View all</a></div></div>
+        </div>
+        <div class="dropdown">
+    <div class="dropdown"><button class="profile-trigger" data-dropdown-trigger><span class="mini-avatar">RK</span><span class="profile-name-block"><span class="name">Raya Khan</span><span class="role">Sales Manager</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dropdown-panel"><div class="menu-list">
+        <a href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My profile</a>
+        <a href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg>Settings</a>
+        <div class="menu-divider"></div>
+        <a class="danger" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Sign out</a>
+    </div>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <div class="breadcrumb"><a href="dashboard.html">Home</a> / <a href="task-list.html">Tasks</a> / <span>Create Task</span></div>
+
+      <form class="form-shell" id="create-task-form" novalidate>
+        <div class="form-card">
+
+          <div class="form-section">
+            <h3>Task details</h3>
+            <p class="hint">Name the task and describe what needs to happen.</p>
+            <div class="form-grid">
+              <div class="field full">
+                <label>Task title <span style="color:var(--danger-500)">*</span></label>
+                <input class="input" id="t-title" type="text" placeholder="e.g. Follow up with Vantage Co." required>
+                <span class="field-error">Task title is required.</span>
+              </div>
+              <div class="field full">
+                <label>Description</label>
+                <textarea class="textarea" id="t-desc" placeholder="What needs to be done? Any context or links?"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Assignment & scheduling</h3>
+            <p class="hint">Set who owns this task and when it's due.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label>Assignee</label>
+                <div class="select-wrap">
+                  <select id="t-assignee">
+                    <option>Raya Khan</option>
+                    <option>Maya Patel</option>
+                    <option>Zain Jawed</option>
+                    <option>Aisha Chaudhry</option>
+                    <option>Omar Basit</option>
+                    <option>Laiba Maaz</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label>Priority</label>
+                <div class="select-wrap">
+                  <select id="t-priority">
+                    <option>High</option>
+                    <option selected>Medium</option>
+                    <option>Low</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label>Status</label>
+                <div class="select-wrap">
+                  <select id="t-status">
+                    <option>To Do</option>
+                    <option>In Progress</option>
+                    <option>Done</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label>Due date</label>
+                <input class="input" id="t-due" type="date">
+              </div>
+              <div class="field">
+                <label>Related to</label>
+                <div class="select-wrap">
+                  <select id="t-related">
+                    <option value="">— None —</option>
+                    <option>Elena Cho (Bramwell Inc.)</option>
+                    <option>Tariq Anwar (Vantage Co.)</option>
+                    <option>Dana Whitfield (Northwind Co.)</option>
+                    <option>Kenji Mori (Summitware)</option>
+                    <option>Priya Gandhi (Orbit Labs)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label>Tags</label>
+                <div class="tag-input" id="task-tag-input">
+                  <input type="text" placeholder="Add tag + enter…">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Checklist</h3>
+            <p class="hint">Break the task into steps.</p>
+            <div id="checklist-items" style="display:flex;flex-direction:column;gap:10px;margin-bottom:12px;">
+              <div class="checklist-item done" style="background:var(--canvas);padding:10px 12px;border-radius:var(--r-sm);border:1px solid var(--border);">
+                <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Review last communication
+              </div>
+              <div class="checklist-item" style="background:var(--canvas);padding:10px 12px;border-radius:var(--r-sm);border:1px solid var(--border);">
+                <span class="tick"></span>
+                Schedule follow-up call
+              </div>
+            </div>
+            <button type="button" id="add-checklist-item" class="btn btn-ghost" style="width:100%;justify-content:center;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+              Add checklist item
+            </button>
+          </div>
+
+        </div>
+
+        <aside class="form-side-card">
+          <h4>Task summary</h4>
+          <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:20px;">
+            <div>
+              <div style="font-size:.74rem;color:var(--ink-400);margin-bottom:4px;">Priority</div>
+              <span id="preview-priority" class="priority-label medium">Medium</span>
+            </div>
+            <div>
+              <div style="font-size:.74rem;color:var(--ink-400);margin-bottom:4px;">Status</div>
+              <span id="preview-status" class="badge badge-new">To Do</span>
+            </div>
+            <div>
+              <div style="font-size:.74rem;color:var(--ink-400);margin-bottom:4px;">Assignee</div>
+              <div id="preview-assignee" style="font-size:.86rem;font-weight:600;">Raya Khan</div>
+            </div>
+            <div>
+              <div style="font-size:.74rem;color:var(--ink-400);margin-bottom:4px;">Due date</div>
+              <div id="preview-due" style="font-size:.86rem;font-weight:600;">Not set</div>
+            </div>
+          </div>
+          <div class="form-actions-row" style="flex-direction:column;gap:10px;">
+            <button type="submit" class="btn btn-primary btn-block">Create Task</button>
+            <a href="task-list.html" class="btn btn-ghost btn-block">Cancel</a>
+          </div>
+        </aside>
+      </form>
+
+    </main>
+     <footer class="app-footer">
+  <span>© 2026 Atlas CRM · All rights reserved</span>
+ </footer>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+const TASKS_KEY = 'atlas_crm_tasks';
+
+// Live preview
+document.getElementById('t-priority').addEventListener('change', function() {
+  const el = document.getElementById('preview-priority');
+  el.textContent = this.value;
+  el.className = 'priority-label ' + (this.value === 'High' ? 'high' : this.value === 'Low' ? 'low' : 'medium');
+});
+document.getElementById('t-status').addEventListener('change', function() {
+  const map = { 'To Do': 'badge-new', 'In Progress': 'badge-negotiation', 'Done': 'badge-won' };
+  const el = document.getElementById('preview-status');
+  el.textContent = this.value;
+  el.className = 'badge ' + (map[this.value] || 'badge-new');
+});
+document.getElementById('t-assignee').addEventListener('change', function() {
+  document.getElementById('preview-assignee').textContent = this.value;
+});
+document.getElementById('t-due').addEventListener('change', function() {
+  document.getElementById('preview-due').textContent = this.value || 'Not set';
+});
+
+// Add checklist item
+document.getElementById('add-checklist-item').addEventListener('click', function() {
+  const text = prompt('Checklist item:');
+  if (!text) return;
+  const div = document.createElement('div');
+  div.className = 'checklist-item';
+  div.style.cssText = 'background:var(--canvas);padding:10px 12px;border-radius:var(--r-sm);border:1px solid var(--border);';
+  div.innerHTML = '<span class="tick"></span>' + text;
+  div.addEventListener('click', function() {
+    this.classList.toggle('done');
+    const tick = this.querySelector('.tick');
+    if (this.classList.contains('done')) {
+      tick.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>';
+    } else {
+      tick.innerHTML = '';
+    }
+  });
+  document.getElementById('checklist-items').appendChild(div);
+});
+
+// Click to toggle existing checklist items
+document.querySelectorAll('#checklist-items .checklist-item').forEach(item => {
+  item.style.cursor = 'pointer';
+  item.addEventListener('click', function() {
+    this.classList.toggle('done');
+    const tick = this.querySelector('.tick');
+    if (this.classList.contains('done')) {
+      tick.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>';
+    } else { tick.innerHTML = ''; }
+  });
+});
+
+// Form submit
+document.getElementById('create-task-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const titleEl = document.getElementById('t-title');
+  const fieldEl = titleEl.closest('.field');
+  if (!titleEl.value.trim()) {
+    fieldEl.classList.add('has-error');
+    titleEl.focus();
+    return;
+  }
+  fieldEl.classList.remove('has-error');
+
+  const task = {
+    id: 't_' + Date.now(),
+    title: titleEl.value.trim(),
+    desc: document.getElementById('t-desc').value.trim(),
+    assignee: document.getElementById('t-assignee').value,
+    priority: document.getElementById('t-priority').value,
+    status: document.getElementById('t-status').value,
+    due: document.getElementById('t-due').value,
+    related: document.getElementById('t-related').value,
+    createdAt: Date.now(),
+  };
+
+  try {
+    const tasks = JSON.parse(localStorage.getItem(TASKS_KEY) || '[]');
+    tasks.unshift(task);
+    localStorage.setItem(TASKS_KEY, JSON.stringify(tasks));
+  } catch(err) {}
+
+  window.location.href = 'task-list.html?added=1';
+});
+</script>
+</body>
+</html>

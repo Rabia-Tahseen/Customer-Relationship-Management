@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customers · Atlas CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <div class="sidebar-overlay"></div>
+ <aside class="sidebar">
+    <div class="sidebar-head">
+      <a href="dashboard.html" style="text-decoration:none;" class="brand-lockup">
+  <span class="brand-mark"><span class="bearing"></span></span>
+  <span class="brand-name">Atlas<span>CRM</span></span>
+</a>
+      <button class="sidebar-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav>
+      <p class="nav-label">Overview</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a></li>
+        <li><a class="nav-item  active" href="customer-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Customers</a></li>
+        <li><a class="nav-item" href="lead-management.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>Leads</a></li>
+        <li><a class="nav-item" href="task-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tasks</a></li>
+        <li><a class="nav-item" href="meetings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Meetings</a></li>
+        <li><a class="nav-item" href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>Calendar</a></li>
+      </ul>
+      <p class="nav-label">Organization</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="employee-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Employees</a></li>
+        <li><a class="nav-item" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</a></li>
+        <li><a class="nav-item" href="notifications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications<span class="nav-badge">5</span></a></li>
+      </ul>
+      <p class="nav-label">Account</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My Profile</a></li>
+        <li><a class="nav-item" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-foot">
+      <span class="mini-avatar">RK</span>
+      <div class="sidebar-foot-text">
+        <div class="name">Raya Khan</div>
+        <div class="role">Sales Manager</div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <button class="menu-toggle" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+      <div class="topbar-titles">
+        <h1>Customers</h1>
+        <p>2,481 customers across all accounts</p>
+      </div>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="text" placeholder="Search customers, leads, tasks…">
+        <kbd class="search-kbd">⌘K</kbd>
+      </div>
+      <div class="topbar-actions">
+        <div class="dropdown">
+          <button class="btn-icon" data-dropdown-trigger aria-label="Notifications">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span class="notif-dot"></span>
+          </button>
+          <div class="dropdown-panel">
+            <div class="dropdown-panel-head"><h4>Notifications</h4><a href="notifications.html">View all</a></div>
+            <div class="notif-item">
+              <span class="notif-icon" style="background:var(--teal-100);color:#0E7C72;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></span>
+              <div><p class="notif-text"><b>Maya Patel</b> closed the Northwind deal.</p><span class="notif-time">8 minutes ago</span></div>
+            </div>
+          </div>
+        </div>
+  <div class="dropdown"><button class="profile-trigger" data-dropdown-trigger><span class="mini-avatar">RK</span><span class="profile-name-block"><span class="name">Raya Khan</span><span class="role">Sales Manager</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dropdown-panel"><div class="menu-list">
+        <a href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My profile</a>
+        <a href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg>Settings</a>
+        <div class="menu-divider"></div>
+        <a class="danger" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Sign out</a>
+    </div>
+      </div>
+    </header>
+
+    <main class="page-content">
+
+      <div class="page-header-row">
+        <div>
+          <div class="breadcrumb"><a href="dashboard.html">Home</a> / <span>Customers</span></div>
+        </div>
+        <a href="add-customer.html" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          Add Customer
+        </a>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="text" id="customer-search" placeholder="Search by name, company, or email…">
+        </div>
+        <div class="filter-select">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+          <select id="filter-status">
+            <option value="">Status: All</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+          </select>
+        </div>
+        <div class="filter-select">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          <select id="filter-segment">
+            <option value="">Segment: All</option>
+            <option value="enterprise">Enterprise</option>
+            <option value="smb">SMB</option>
+            <option value="startup">Startup</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="data-table" id="customer-table">
+            <thead>
+              <tr>
+                <th class="checkbox-cell"><input type="checkbox" id="select-all-customers"></th>
+                <th class="sortable"><span>Customer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10l5 5 5-5M7 14l5-5 5 5"/></svg></span></th>
+                <th>Company</th>
+                <th>Segment</th>
+                <th>Status</th>
+                <th>Owner</th>
+                <th class="sortable"><span>Lifetime Value <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10l5 5 5-5M7 14l5-5 5 5"/></svg></span></th>
+                <th style="text-align:right;">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="checkbox-cell"><input type="checkbox"></td>
+                <td>
+                  <a href="customer-profile.html?id=elena" class="cell-person">
+                    <span class="cell-avatar" style="background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">EC</span>
+                    <span class="meta"><span class="name">Elena Cho</span><span class="sub">elena@bramwell.com</span></span>
+                  </a>
+                </td>
+                <td>Bramwell Inc.</td>
+                <td>Enterprise</td>
+                <td><span class="badge badge-active">Active</span></td>
+                <td class="cell-muted">Raya Khan</td>
+                <td class="cell-mono">$48,200</td>
+                <td>
+                  <div class="row-actions"><a class="action-btn" href="customer-profile.html" title="View"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></a></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="checkbox-cell"><input type="checkbox"></td>
+                <td>
+                  <a href="customer-profile.html?id=tariq" class="cell-person">
+                    <span class="cell-avatar" style="background:linear-gradient(135deg,var(--teal-500),var(--blue-500));">TA</span>
+                    <span class="meta"><span class="name">Tariq Anwar</span><span class="sub">tariq@vantageco.com</span></span>
+                  </a>
+                </td>
+                <td>Vantage Co.</td>
+                <td>SMB</td>
+                <td><span class="badge badge-active">Active</span></td>
+                <td class="cell-muted">Maya Patel</td>
+                <td class="cell-mono">$12,750</td>
+                <td>
+                  <div class="row-actions"><a class="action-btn" href="customer-profile.html" title="View"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></a></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="checkbox-cell"><input type="checkbox"></td>
+                <td>
+                  <a href="customer-profile.html?id=dana" class="cell-person">
+                    <span class="cell-avatar" style="background:linear-gradient(135deg,var(--amber-500),var(--coral-500));">DW</span>
+                    <span class="meta"><span class="name">Daina Marcus</span><span class="sub">dana@northwind.io</span></span>
+                  </a>
+                </td>
+                <td>Northwind Co.</td>
+                <td>Enterprise</td>
+                <td><span class="badge badge-inactive">Inactive</span></td>
+                <td class="cell-muted">Raya Khan</td>
+                <td class="cell-mono">$31,400</td>
+                <td>
+                  <div class="row-actions"><a class="action-btn" href="customer-profile.html" title="View"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></a></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="checkbox-cell"><input type="checkbox"></td>
+                <td>
+                  <a href="customer-profile.html?id=rhea" class="cell-person">
+                    <span class="cell-avatar" style="background:linear-gradient(135deg,var(--violet-500),var(--blue-600));">RK</span>
+                    <span class="meta"><span class="name">Seena Lipaz</span><span class="sub">rhea@solstice.dev</span></span>
+                  </a>
+                </td>
+                <td>Solstice Labs</td>
+                <td>Startup</td>
+                <td><span class="badge badge-active">Active</span></td>
+                <td class="cell-muted">Zain Jawed</td>
+                <td class="cell-mono">$6,900</td>
+                <td>
+                  <div class="row-actions"><a class="action-btn" href="customer-profile.html" title="View"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></a></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="checkbox-cell"><input type="checkbox"></td>
+                <td>
+                  <a href="customer-profile.html?id=marcus" class="cell-person">
+                    <span class="cell-avatar" style="background:linear-gradient(135deg,var(--blue-600),var(--teal-500));">MO</span>
+                    <span class="meta"><span class="name">Haider Faiz</span><span class="sub">marcus@delgado.com</span></span>
+                  </a>
+                </td>
+                <td>Delgado & Sons</td>
+                <td>SMB</td>
+                <td><span class="badge badge-active">Active</span></td>
+                <td class="cell-muted">Maya Patel</td>
+                <td class="cell-mono">$19,300</td>
+                <td>
+                  <div class="row-actions"><a class="action-btn" href="customer-profile.html" title="View"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></a></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="checkbox-cell"><input type="checkbox"></td>
+                <td>
+                  <a href="customer-profile.html?id=lina" class="cell-person">
+                    <span class="cell-avatar" style="background:linear-gradient(135deg,var(--coral-500),var(--amber-500));">LF</span>
+                    <span class="meta"><span class="name">Lina Fischer</span><span class="sub">lina@harborline.eu</span></span>
+                  </a>
+                </td>
+                <td>Harborline GmbH</td>
+                <td>Enterprise</td>
+                <td><span class="badge badge-inactive">Inactive</span></td>
+                <td class="cell-muted">Zain Jawed</td>
+                <td class="cell-mono">$54,000</td>
+                <td>
+                  <div class="row-actions"><a class="action-btn" href="customer-profile.html" title="View"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></a></div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pagination-bar">
+          <span class="pagination-info">Showing <b>1–6</b> of <b>2,481</b> customers</span>
+          <div class="pagination-controls">
+            <button class="page-btn" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <button class="page-btn">…</button>
+            <button class="page-btn">414</button>
+            <button class="page-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+     <footer class="app-footer">
+  <span>© 2026 Atlas CRM · All rights reserved</span>
+ </footer>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

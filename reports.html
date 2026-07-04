@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports · Atlas CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+<div class="sidebar-overlay"></div>
+ <aside class="sidebar">
+    <div class="sidebar-head">
+      <a href="dashboard.html" style="text-decoration:none;" class="brand-lockup">
+  <span class="brand-mark"><span class="bearing"></span></span>
+  <span class="brand-name">Atlas<span>CRM</span></span>
+</a>
+      <button class="sidebar-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav>
+      <p class="nav-label">Overview</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a></li>
+        <li><a class="nav-item" href="customer-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Customers</a></li>
+        <li><a class="nav-item" href="lead-management.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>Leads</a></li>
+        <li><a class="nav-item" href="task-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tasks</a></li>
+        <li><a class="nav-item" href="meetings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Meetings</a></li>
+        <li><a class="nav-item" href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>Calendar</a></li>
+      </ul>
+      <p class="nav-label">Organization</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="employee-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Employees</a></li>
+        <li><a class="nav-item  active" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</a></li>
+        <li><a class="nav-item" href="notifications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications<span class="nav-badge">5</span></a></li>
+      </ul>
+      <p class="nav-label">Account</p>
+      <ul class="nav-list">
+        <li><a class="nav-item" href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My Profile</a></li>
+        <li><a class="nav-item" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a></li>
+      </ul>
+    </nav>
+  <div class="sidebar-foot"><span class="mini-avatar">RK</span><div class="sidebar-foot-text"><div class="name">Raya Khan</div><div class="role">Sales Manager</div></div></div>
+</aside>
+<div class="main-col">
+<header class="topbar">
+  <button class="menu-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+  <div class="topbar-titles"><h1>Reports</h1><p>Performance overview and analytics</p></div>
+  <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" placeholder="Search reports…"><kbd class="search-kbd">⌘K</kbd></div>
+  <div class="topbar-actions">
+    <div class="dropdown"><button class="btn-icon" data-dropdown-trigger><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-dot"></span></button>
+      <div class="dropdown-panel"><div class="dropdown-panel-head"><h4>Notifications</h4><a href="notifications.html">View all</a></div></div>
+    </div>
+     <div class="dropdown"><button class="profile-trigger" data-dropdown-trigger><span class="mini-avatar">RK</span><span class="profile-name-block"><span class="name">Raya Khan</span><span class="role">Sales Manager</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dropdown-panel"><div class="menu-list">
+        <a href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My profile</a>
+        <a href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg>Settings</a>
+        <div class="menu-divider"></div>
+        <a class="danger" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Sign out</a>
+    </div>
+  </div>
+</header>
+<main class="page-content">
+  <div class="breadcrumb"><a href="dashboard.html">Home</a> / <span>Reports</span></div>
+
+  <div class="report-grid">
+    <div class="analytics-card"><div class="stat-icon teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="a-val">2,481</div><div class="a-lbl">Total Customers</div><div class="a-trend up">▲ 8.2%</div><div class="mini-bar"><div class="mini-bar-fill" style="width:82%"></div></div></div>
+    <div class="analytics-card"><div class="stat-icon coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></div><div class="a-val">$184k</div><div class="a-lbl">Pipeline Value</div><div class="a-trend up">▲ 12.4%</div><div class="mini-bar"><div class="mini-bar-fill" style="width:68%"></div></div></div>
+    <div class="analytics-card"><div class="stat-icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><div class="a-val">68%</div><div class="a-lbl">Win Rate</div><div class="a-trend up">▲ 3.1%</div><div class="mini-bar"><div class="mini-bar-fill" style="width:68%"></div></div></div>
+    <div class="analytics-card"><div class="stat-icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="a-val">24d</div><div class="a-lbl">Avg Deal Cycle</div><div class="a-trend down">▼ 2 days</div><div class="mini-bar"><div class="mini-bar-fill" style="width:45%;background:linear-gradient(90deg,var(--amber-500),var(--coral-500))"></div></div></div>
+  </div>
+
+  <div class="charts-row">
+    <div class="chart-card">
+      <div class="card-head" style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;">
+        <div><h3>Monthly Revenue</h3><p style="font-size:.8rem;color:var(--ink-600);">Booked vs Forecast · 2026</p></div>
+        <div class="pill-toggle"><button class="active" onclick="switchPeriod('monthly',this)">Monthly</button><button onclick="switchPeriod('quarterly',this)">Quarterly</button></div>
+      </div>
+      <div class="chart-legend" style="margin-bottom:8px;"><span><span class="legend-tick teal"></span>Booked</span><span><span class="legend-tick coral"></span>Forecast</span></div>
+      <div style="position:relative;">
+        <svg id="report-chart" viewBox="0 0 640 220" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;"><g id="rpt-bars"></g><g id="rpt-line"></g><g id="rpt-labels"></g></svg>
+        <div id="rpt-tooltip" class="chart-tooltip"></div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <h3 style="margin-bottom:16px;">Leads by Stage</h3>
+      <div class="donut-wrap">
+        <svg viewBox="0 0 120 120" width="120" height="120" style="flex-shrink:0;">
+          <circle cx="60" cy="60" r="46" fill="none" stroke="var(--border)" stroke-width="16"/>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="var(--blue-500)" stroke-width="16" stroke-dasharray="98 191" stroke-dashoffset="0"/>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="var(--teal-500)" stroke-width="16" stroke-dasharray="63 226" stroke-dashoffset="-98"/>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="var(--amber-500)" stroke-width="16" stroke-dasharray="48 241" stroke-dashoffset="-161"/>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="var(--violet-500)" stroke-width="16" stroke-dasharray="30 259" stroke-dashoffset="-209"/>
+          <text x="60" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink-900)" font-family="JetBrains Mono,monospace">364</text>
+        </svg>
+        <div class="donut-legend">
+          <div class="legend-row"><span class="legend-dot" style="background:var(--blue-500)"></span>New<span class="legend-val" style="margin-left:12px;">142</span></div>
+          <div class="legend-row"><span class="legend-dot" style="background:var(--teal-500)"></span>Qualified<span class="legend-val" style="margin-left:12px;">91</span></div>
+          <div class="legend-row"><span class="legend-dot" style="background:var(--amber-500)"></span>Negotiation<span class="legend-val" style="margin-left:12px;">69</span></div>
+          <div class="legend-row"><span class="legend-dot" style="background:var(--violet-500)"></span>Won<span class="legend-val" style="margin-left:12px;">62</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-card">
+    <div style="padding:18px 18px 0;"><h3 style="font-size:1rem;">Top Performers — June 2026</h3></div>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead><tr><th>Employee</th><th>Deals Closed</th><th>Revenue</th><th>Leads Won</th><th>Tasks Done</th><th>Score</th></tr></thead>
+        <tbody>
+          <tr><td><a href="employee-profile.html?id=raya" class="cell-person"><span class="cell-avatar" style="background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">RK</span><span class="meta"><span class="name">Raya Khan</span><span class="sub">Sales Manager</span></span></a></td><td>12</td><td class="cell-mono">$48,200</td><td>8</td><td>24</td><td><span class="badge badge-active">96%</span></td></tr>
+          <tr><td><a href="employee-profile.html?id=maya" class="cell-person"><span class="cell-avatar" style="background:linear-gradient(135deg,var(--teal-500),var(--blue-500));">MP</span><span class="meta"><span class="name">Maya Patel</span><span class="sub">Account Executive</span></span></a></td><td>9</td><td class="cell-mono">$31,400</td><td>14</td><td>18</td><td><span class="badge badge-active">91%</span></td></tr>
+          <tr><td><a href="employee-profile.html?id=zain" class="cell-person"><span class="cell-avatar" style="background:linear-gradient(135deg,var(--violet-500),var(--blue-600));">ZJ</span><span class="meta"><span class="name">Zain Jawed</span><span class="sub">CS Lead</span></span></a></td><td>5</td><td class="cell-mono">$18,100</td><td>5</td><td>31</td><td><span class="badge badge-new">88%</span></td></tr>
+          <tr><td><a href="employee-profile.html?id=laiba" class="cell-person"><span class="cell-avatar" style="background:linear-gradient(135deg,var(--coral-500),var(--amber-500));">LM</span><span class="meta"><span class="name">Laiba Maaz</span><span class="sub">Growth Marketer</span></span></a></td><td>3</td><td class="cell-mono">$9,800</td><td>6</td><td>19</td><td><span class="badge badge-new">93%</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+ <footer class="app-footer">
+  <span>© 2026 Atlas CRM · All rights reserved</span>
+ </footer>
+</div>
+</div>
+<script src="js/main.js"></script>
+<script>
+const datasets={monthly:{labels:['Jan','Feb','Mar','Apr','May','Jun'],bars:[42,55,49,68,61,78],line:[46,50,52,58,60,67]},quarterly:{labels:['Q1 25','Q2 25','Q3 25','Q4 25','Q1 26','Q2 26'],bars:[110,138,145,160,148,186],line:[115,130,140,152,155,175]}};
+function renderReportChart(key){
+  const data=datasets[key];const n=data.labels.length;
+  const W=640,H=200,pL=8,pR=8,pB=28,pT=10,plotW=W-pL-pR,plotH=H-pT-pB;
+  const slot=plotW/n;const barW=Math.min(40,slot*.42);
+  const bG=document.getElementById('rpt-bars'),lG=document.getElementById('rpt-line'),lblG=document.getElementById('rpt-labels');
+  bG.innerHTML='';lG.innerHTML='';lblG.innerHTML='';
+  const max=Math.max(...data.bars,...data.line)*1.15;const pts=[];
+  data.bars.forEach((v,i)=>{
+    const cx=pL+slot*i+slot/2,bh=(v/max)*plotH,x=cx-barW/2,y=pT+plotH-bh;
+    const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    r.setAttribute('class','bar-rect');r.setAttribute('x',x.toFixed(1));r.setAttribute('width',barW.toFixed(1));r.setAttribute('rx',6);
+    r.setAttribute('y',(pT+plotH).toFixed(1));r.setAttribute('height','0');bG.appendChild(r);
+    requestAnimationFrame(()=>{r.style.transition=`y .6s ease ${i*.05}s,height .6s ease ${i*.05}s`;r.setAttribute('y',y.toFixed(1));r.setAttribute('height',bh.toFixed(1));});
+    const lbl=document.createElementNS('http://www.w3.org/2000/svg','text');lbl.setAttribute('x',cx.toFixed(1));lbl.setAttribute('y',H-6);lbl.setAttribute('text-anchor','middle');lbl.setAttribute('class','chart-axis-label');lbl.textContent=data.labels[i];lblG.appendChild(lbl);
+    const ly=pT+plotH-(data.line[i]/max)*plotH;pts.push([cx,ly]);
+  });
+  const pathD=pts.map((p,i)=>i===0?`M${p[0]},${p[1]}`:`L${p[0]},${p[1]}`).join(' ');
+  lG.innerHTML=`<path class="chart-line-path" d="${pathD}" fill="none" stroke-width="3" stroke-linecap="round"></path>${pts.map(p=>`<circle class="chart-line-dot" cx="${p[0]}" cy="${p[1]}" r="4.5" stroke-width="2.5"></circle>`).join('')}`;
+  const path=lG.querySelector('path');const len=path.getTotalLength();path.style.strokeDasharray=len;path.style.strokeDashoffset=len;
+  requestAnimationFrame(()=>{path.style.transition='stroke-dashoffset 1s ease .15s';path.style.strokeDashoffset='0';});
+}
+function switchPeriod(key,btn){document.querySelectorAll('.pill-toggle button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderReportChart(key);}
+renderReportChart('monthly');
+</script>
+</body>
+</html>

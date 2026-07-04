@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Settings · Atlas CRM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Fix to ensure the footer stays pinned to the bottom of the screen on short tabs */
+  .main-col {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  .page-content {
+    flex: 1;
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+<div class="sidebar-overlay"></div>
+ <aside class="sidebar">
+    <div class="sidebar-head">
+      <a href="dashboard.html" style="text-decoration:none;" class="brand-lockup">
+  <span class="brand-mark"><span class="bearing"></span></span>
+  <span class="brand-name">Atlas<span>CRM</span></span>
+</a>
+      <button class="sidebar-close" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav>
+    <p class="nav-label">Overview</p>
+    <ul class="nav-list">
+      <li><a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</a></li>
+      <li><a class="nav-item" href="customer-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Customers</a></li>
+      <li><a class="nav-item" href="lead-management.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>Leads</a></li>
+      <li><a class="nav-item" href="task-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tasks</a></li>
+      <li><a class="nav-item" href="meetings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Meetings</a></li>
+      <li><a class="nav-item" href="calendar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>Calendar</a></li>
+    </ul>
+    <p class="nav-label">Organization</p>
+    <ul class="nav-list">
+      <li><a class="nav-item" href="employee-list.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Employees</a></li>
+      <li><a class="nav-item" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>Reports</a></li>
+      <li><a class="nav-item" href="notifications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications<span class="nav-badge">5</span></a></li>
+    </ul>
+    <p class="nav-label">Account</p>
+    <ul class="nav-list">
+      <li><a class="nav-item" href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My Profile</a></li>
+      <li><a class="nav-item active" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a></li>
+    </ul>
+  </nav>
+</aside>
+
+<div class="main-col">
+<header class="topbar">
+  <button class="menu-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+  <div class="topbar-titles"><h1>Settings</h1><p>Manage your account and workspace preferences</p></div>
+  <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" placeholder="Search settings…"><kbd class="search-kbd">⌘K</kbd></div>
+  <div class="topbar-actions">
+    <div class="dropdown"><button class="btn-icon" data-dropdown-trigger><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-dot"></span></button>
+      <div class="dropdown-panel"><div class="dropdown-panel-head"><h4>Notifications</h4><a href="notifications.html">View all</a></div></div>
+    </div>
+     <div class="dropdown"><button class="profile-trigger" data-dropdown-trigger><span class="mini-avatar">RK</span><span class="profile-name-block"><span class="name">Raya Khan</span><span class="role">Sales Manager</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dropdown-panel"><div class="menu-list">
+        <a href="user-profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>My profile</a>
+        <a href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/></svg>Settings</a>
+        <div class="menu-divider"></div>
+        <a class="danger" href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Sign out</a>
+    </div>
+  </div>
+  </div>
+</header>
+
+<main class="page-content">
+  <div class="breadcrumb"><a href="dashboard.html">Home</a> / <span>Settings</span></div>
+
+  <div class="settings-layout">
+    <div class="settings-nav">
+      <div class="settings-nav-item active" data-tab="account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>Account</div>
+      <div class="settings-nav-item" data-tab="notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>Notifications</div>
+      <div class="settings-nav-item" data-tab="appearance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>Appearance</div>
+      <div class="settings-nav-item" data-tab="security"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Security</div>
+      <div class="settings-nav-item" data-tab="company"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Company</div>
+    </div>
+
+    <div>
+      <!-- Account Tab -->
+      <div class="settings-tab-content" id="tab-account">
+        <div class="settings-section">
+          <h3>Account Information</h3>
+          <p class="hint">Update your personal details and contact information.</p>
+          <div class="avatar-upload">
+            <span class="mini-avatar" style="width:64px;height:64px;font-size:1.4rem;background:linear-gradient(135deg,var(--blue-500),var(--violet-500));">RK</span>
+            <div>
+              <div style="font-weight:600;margin-bottom:6px;">Profile photo</div>
+              <button class="avatar-upload-btn" onclick="alert('In a real app this would open a file picker.')">Change photo</button>
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="field"><label>Full name</label><input class="input" type="text" value="Raya Khan" id="s-name"></div>
+            <div class="field"><label>Email</label><input class="input" type="email" value="raya@atlascrm.io" id="s-email"></div>
+            <div class="field"><label>Phone</label><input class="input" type="tel" value="+1 (555) 200-1100" id="s-phone"></div>
+            <div class="field"><label>Job title</label><input class="input" type="text" value="Sales Manager" id="s-title"></div>
+            <div class="field"><label>Location</label><input class="input" type="text" value="Karachi, PK" id="s-loc"></div>
+            <div class="field"><label>Timezone</label><div class="select-wrap"><select><option selected>Asia/Karachi (UTC+5)</option><option>America/New_York (UTC-5)</option><option>Europe/London (UTC+0)</option><option>Asia/Dubai (UTC+4)</option></select></div></div>
+          </div>
+          <div class="settings-section-footer">
+            <button class="btn btn-ghost" onclick="this.textContent='Reverted';setTimeout(()=>this.textContent='Discard changes',1500)">Discard changes</button>
+            <button class="btn btn-primary" onclick="saveSettings(this)">Save changes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notifications Tab -->
+      <div class="settings-tab-content" id="tab-notifications" style="display:none;">
+        <div class="settings-section">
+          <h3>Notification Preferences</h3>
+          <p class="hint">Choose what you get notified about.</p>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">Deal closed alerts</div><div class="d">Get notified when a deal is won or lost</div></div><label class="toggle"><input type="checkbox" checked onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">Meeting reminders</div><div class="d">Reminder 30 minutes before each meeting</div></div><label class="toggle"><input type="checkbox" checked onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">Task due alerts</div><div class="d">Alert when a task is due today</div></div><label class="toggle"><input type="checkbox" checked onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">New lead assigned</div><div class="d">Notify when a lead is assigned to you</div></div><label class="toggle"><input type="checkbox" onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">Weekly digest email</div><div class="d">Summary of your week every Monday</div></div><label class="toggle"><input type="checkbox" checked onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+        </div>
+      </div>
+
+      <!-- Appearance Tab -->
+      <div class="settings-tab-content" id="tab-appearance" style="display:none;">
+        <div class="settings-section">
+          <h3>Theme & Appearance</h3>
+          <p class="hint">Personalise how Atlas CRM looks for you.</p>
+          <div class="field" style="margin-bottom:18px;"><label>Accent colour</label>
+            <div class="color-swatches">
+              <div class="color-swatch selected" style="background:#2A5EF0;" title="Blue" onclick="selectSwatch(this,'#2A5EF0')"></div>
+              <div class="color-swatch" style="background:#7C6FF0;" title="Violet" onclick="selectSwatch(this,'#7C6FF0')"></div>
+              <div class="color-swatch" style="background:#2EC4B6;" title="Teal" onclick="selectSwatch(this,'#2EC4B6')"></div>
+              <div class="color-swatch" style="background:#F2A93B;" title="Amber" onclick="selectSwatch(this,'#F2A93B')"></div>
+              <div class="color-swatch" style="background:#FF6B4A;" title="Coral" onclick="selectSwatch(this,'#FF6B4A')"></div>
+            </div>
+          </div>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">Compact sidebar</div><div class="d">Show only icons in the sidebar</div></div><label class="toggle"><input type="checkbox" onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">Smooth animations</div><div class="d">Enable transition animations across the app</div></div><label class="toggle"><input type="checkbox" checked onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+        </div>
+      </div>
+
+      <!-- Security Tab -->
+      <div class="settings-tab-content" id="tab-security" style="display:none;">
+        <div class="settings-section">
+          <h3>Change Password</h3>
+          <p class="hint">Choose a strong password you don't use elsewhere.</p>
+          <div class="form-grid">
+            <div class="field full"><label>Current password</label><input class="input" type="password" placeholder="Enter current password" id="s-cur-pw"></div>
+            <div class="field"><label>New password</label><input class="input" type="password" placeholder="Min. 8 characters" id="s-new-pw"></div>
+            <div class="field"><label>Confirm password</label><input class="input" type="password" placeholder="Repeat new password" id="s-conf-pw"></div>
+          </div>
+          <div class="settings-section-footer">
+            <button class="btn btn-primary" onclick="changePw()">Update password</button>
+          </div>
+        </div>
+        <div class="settings-section">
+          <h3>Two-Factor Authentication</h3>
+          <p class="hint">Add an extra layer of security to your account.</p>
+          <div class="toggle-row"><div class="toggle-row-text"><div class="t">Enable 2FA</div><div class="d">Use an authenticator app for login</div></div><label class="toggle"><input type="checkbox" onchange="saveToggle(this)"><span class="toggle-slider"></span></label></div>
+        </div>
+        <div class="danger-zone">
+          <div><h4>Delete Account</h4><p>Permanently delete your account and all associated data. This cannot be undone.</p></div>
+          <button class="btn" style="background:var(--danger-500);color:#fff;flex-shrink:0;" onclick="if(confirm('Are you sure? This cannot be undone.'))alert('Account deletion requires backend — this is a UI demo.')">Delete Account</button>
+        </div>
+      </div>
+
+      <!-- Company Tab -->
+      <div class="settings-tab-content" id="tab-company" style="display:none;">
+        <div class="settings-section">
+          <h3>Company Information</h3>
+          <p class="hint">Details shown across your CRM workspace.</p>
+          <div class="form-grid">
+            <div class="field full"><label>Company name</label><input class="input" type="text" value="Atlas Workspace Inc." id="s-company"></div>
+            <div class="field"><label>Industry</label><div class="select-wrap"><select><option selected>Software / SaaS</option><option>Finance</option><option>Healthcare</option><option>Retail</option><option>Other</option></select></div></div>
+            <div class="field"><label>Company size</label><div class="select-wrap"><select><option>1–10</option><option>11–50</option><option selected>51–200</option><option>201–500</option><option>500+</option></select></div></div>
+            <div class="field"><label>Website</label><input class="input" type="url" value="https://atlascrm.io" id="s-site"></div>
+            <div class="field"><label>Support email</label><input class="input" type="email" value="support@atlascrm.io" id="s-support"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="app-footer">
+  <span>© 2026 Atlas CRM · All rights reserved</span>
+</footer>
+</div>
+</div>
+<script src="js/main.js"></script>
+<script>
+// Settings tabs
+document.querySelectorAll('.settings-nav-item[data-tab]').forEach(item=>{
+  item.addEventListener('click',function(){
+    document.querySelectorAll('.settings-nav-item').forEach(i=>i.classList.remove('active'));
+    this.classList.add('active');
+    document.querySelectorAll('.settings-tab-content').forEach(t=>t.style.display='none');
+    const tab=document.getElementById('tab-'+this.dataset.tab);
+    if(tab)tab.style.display='block';
+  });
+});
+function saveSettings(btn){
+  const orig=btn.textContent;btn.textContent='Saved ✓';btn.disabled=true;btn.style.background='var(--teal-500)';
+  setTimeout(()=>{btn.textContent=orig;btn.disabled=false;btn.style.background='';},2000);
+}
+function saveToggle(inp){
+  const label=inp.closest('.toggle-row').querySelector('.t').textContent;
+  console.log(label,'toggled to',inp.checked);
+}
+function selectSwatch(el,color){
+  document.querySelectorAll('.color-swatch').forEach(s=>s.classList.remove('selected'));
+  el.classList.add('selected');
+  document.documentElement.style.setProperty('--blue-600',color);
+  document.documentElement.style.setProperty('--blue-500',color);
+}
+function changePw(){
+  const cur=document.getElementById('s-cur-pw').value;
+  const np=document.getElementById('s-new-pw').value;
+  const cp=document.getElementById('s-conf-pw').value;
+  if(!cur||!np||!cp){alert('Please fill in all password fields.');return;}
+  if(np!==cp){alert('New passwords do not match.');return;}
+  if(np.length<8){alert('Password must be at least 8 characters.');return;}
+  document.getElementById('s-cur-pw').value='';
+  document.getElementById('s-new-pw').value='';
+  document.getElementById('s-conf-pw').value='';
+  const b=document.createElement('div');b.className='alert alert-success';b.style.marginBottom='0';
+  b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><div><strong>Password updated successfully.</strong></div>';
+  document.querySelector('.page-content').insertAdjacentElement('afterbegin',b);setTimeout(()=>b.remove(),3000);
+}
+</script>
+</body>
+</html>
